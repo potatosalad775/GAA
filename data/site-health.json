@@ -1,58 +1,8 @@
 {
 	"v": 1,
 	"trackingSince": "2026-10-13",
-	"lastDigest": "2026-11",
-	"events": [
-		{
-			"date": "2026-11-23",
-			"kind": "unreachable",
-			"key": "https://squig.link/lab/hoods/",
-			"label": "Hoods (IEMs)",
-			"url": "https://squig.link/lab/hoods/"
-		},
-		{
-			"date": "2026-11-23",
-			"kind": "unreachable",
-			"key": "https://ragnarok.squig.link/headphones/",
-			"label": "Ragnarok (Headphones)",
-			"url": "https://ragnarok.squig.link/headphones/"
-		},
-		{
-			"date": "2026-11-24",
-			"kind": "recovered",
-			"key": "https://squig.link/lab/hoods/",
-			"label": "Hoods (IEMs)",
-			"url": "https://squig.link/lab/hoods/"
-		},
-		{
-			"date": "2026-11-24",
-			"kind": "recovered",
-			"key": "https://ragnarok.squig.link/headphones/",
-			"label": "Ragnarok (Headphones)",
-			"url": "https://ragnarok.squig.link/headphones/"
-		},
-		{
-			"date": "2026-11-25",
-			"kind": "added",
-			"key": "https://ideru.squig.link/headphones/",
-			"label": "Ideru (Headphones)",
-			"url": "https://ideru.squig.link/headphones/"
-		},
-		{
-			"date": "2026-11-26",
-			"kind": "recovered",
-			"key": "https://ideru.squig.link/headphones/",
-			"label": "Ideru (Headphones)",
-			"url": "https://ideru.squig.link/headphones/"
-		},
-		{
-			"date": "2026-11-26",
-			"kind": "recovered",
-			"key": "https://ideru.squig.link/",
-			"label": "Ideru (IEMs)",
-			"url": "https://ideru.squig.link/"
-		}
-	],
+	"lastDigest": "2026-12",
+	"events": [],
 	"dbs": {
 		"https://achoreviews.squig.link/": {
 			"id": "squigsites:achoreviews:iems",

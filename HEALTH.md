@@ -1,22 +1,26 @@
-# Registry health — 2026-10
+# Registry health — 2026-11
 
-_Generated 2026-11-01 by the scheduled workflow. Covers events from 2026-10 and the state as of 2026-11-01._
+_Generated 2026-12-02 by the scheduled workflow. Covers events from 2026-11 and the state as of 2026-12-02._
 
 ## Snapshot
 
-- **125** sites, **151** databases
-- **149** verified, **2** unverified
-- **0** unverified for 30+ days
+- **125** sites, **152** databases
+- **151** verified, **1** unverified
+- **1** unverified for 30+ days
 
 ## This month
 
 - 1 database added, 0 removed
-- 0 went unreachable, 0 recovered
+- 2 went unreachable, 4 recovered
 
 ### Added
 
-- 2026-10-24 — Headphone Zone (IEMs) — <https://headphonezone.squig.link/>
+- 2026-11-25 — Ideru (Headphones) — <https://ideru.squig.link/headphones/>
 
 ## Unreachable for 30+ days
 
-None.
+Days are counted from the first failed check since tracking began on 2026-10-13. These are registered upstream but have not been reachable by GraphAggregator for over a month — candidates for cleanup at the source.
+
+| Site | Type | Unverified since | Days | URL |
+| --- | --- | --- | ---: | --- |
+| DHRME | Headphones | 2026-10-13 | 50 | <https://dhrme.squig.link/headphones/> |
