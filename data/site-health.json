@@ -2,7 +2,36 @@
 	"v": 1,
 	"trackingSince": "2026-10-13",
 	"lastDigest": "2026-12",
-	"events": [],
+	"events": [
+		{
+			"date": "2026-12-09",
+			"kind": "unreachable",
+			"key": "https://ankramutt.squig.link/",
+			"label": "Ankramutt (IEMs)",
+			"url": "https://ankramutt.squig.link/"
+		},
+		{
+			"date": "2026-12-09",
+			"kind": "unreachable",
+			"key": "https://arc.squig.link/",
+			"label": "Arc (IEMs)",
+			"url": "https://arc.squig.link/"
+		},
+		{
+			"date": "2026-12-09",
+			"kind": "unreachable",
+			"key": "https://bakkwatan.squig.link/",
+			"label": "Bakkwatan (IEMs)",
+			"url": "https://bakkwatan.squig.link/"
+		},
+		{
+			"date": "2026-12-09",
+			"kind": "unreachable",
+			"key": "https://theaudiostore.squig.link/",
+			"label": "The Audio Store (IEMs)",
+			"url": "https://theaudiostore.squig.link/"
+		}
+	],
 	"dbs": {
 		"https://achoreviews.squig.link/": {
 			"id": "squigsites:achoreviews:iems",
@@ -51,14 +80,16 @@
 			"siteName": "Ankramutt",
 			"type": "IEMs",
 			"url": "https://ankramutt.squig.link/",
-			"firstSeen": "2026-10-13"
+			"firstSeen": "2026-10-13",
+			"unverifiedSince": "2026-12-09"
 		},
 		"https://arc.squig.link/": {
 			"id": "squigsites:arc:iems",
 			"siteName": "Arc",
 			"type": "IEMs",
 			"url": "https://arc.squig.link/",
-			"firstSeen": "2026-10-13"
+			"firstSeen": "2026-10-13",
+			"unverifiedSince": "2026-12-09"
 		},
 		"https://arn.squig.link/": {
 			"id": "squigsites:arn:iems",
@@ -107,7 +138,8 @@
 			"siteName": "Bakkwatan",
 			"type": "IEMs",
 			"url": "https://bakkwatan.squig.link/",
-			"firstSeen": "2026-10-13"
+			"firstSeen": "2026-10-13",
+			"unverifiedSince": "2026-12-09"
 		},
 		"https://banzai1122.squig.link/": {
 			"id": "squigsites:banzai1122:iems",
@@ -997,7 +1029,8 @@
 			"siteName": "The Audio Store",
 			"type": "IEMs",
 			"url": "https://theaudiostore.squig.link/",
-			"firstSeen": "2026-10-13"
+			"firstSeen": "2026-10-13",
+			"unverifiedSince": "2026-12-09"
 		},
 		"https://therollo9.squig.link/": {
 			"id": "squigsites:therollo9:iems",
